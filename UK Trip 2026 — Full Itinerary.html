@@ -1,0 +1,1308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UK Trip 2026 — The Prance Family</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Raleway:wght@300;400;500;600&display=swap');
+
+  :root {
+    --navy: #1a2744;
+    --red: #C8102E;
+    --cream: #f9f5ef;
+    --gold: #b8963e;
+    --light-gold: #e8d5a3;
+    --mid: #4a5568;
+    --light: #e8e0d5;
+    --white: #ffffff;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background-color: var(--cream);
+    color: var(--navy);
+    font-family: 'EB Garamond', Georgia, serif;
+    font-size: 17px;
+    line-height: 1.7;
+  }
+
+  /* HEADER */
+  .hero {
+    background-color: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: 70px 40px 60px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 6px;
+    background: linear-gradient(to right, var(--red) 33%, var(--white) 33%, var(--white) 66%, var(--red) 66%);
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 6px;
+    background: linear-gradient(to right, var(--red) 33%, var(--white) 33%, var(--white) 66%, var(--red) 66%);
+  }
+
+  .crown {
+    font-size: 48px;
+    margin-bottom: 16px;
+    display: block;
+    filter: drop-shadow(0 2px 8px rgba(184,150,62,0.5));
+  }
+
+  .hero-subtitle {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 300;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    font-size: 12px;
+    color: var(--light-gold);
+    margin-bottom: 18px;
+  }
+
+  .hero h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(36px, 6vw, 72px);
+    font-weight: 900;
+    line-height: 1.1;
+    color: var(--white);
+    letter-spacing: -0.01em;
+  }
+
+  .hero h1 em {
+    color: var(--light-gold);
+    font-style: italic;
+  }
+
+  .hero-dates {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 300;
+    letter-spacing: 0.2em;
+    font-size: 13px;
+    color: rgba(255,255,255,0.65);
+    margin-top: 20px;
+    text-transform: uppercase;
+  }
+
+  .divider-ornament {
+    text-align: center;
+    color: var(--gold);
+    font-size: 22px;
+    margin: 10px 0;
+    letter-spacing: 8px;
+  }
+
+  /* QUICK DETAILS STRIP */
+  .quick-strip {
+    background-color: var(--red);
+    color: var(--white);
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0;
+  }
+
+  .quick-item {
+    padding: 18px 32px;
+    text-align: center;
+    border-right: 1px solid rgba(255,255,255,0.2);
+    flex: 1;
+    min-width: 160px;
+  }
+
+  .quick-item:last-child { border-right: none; }
+
+  .quick-label {
+    font-family: 'Raleway', sans-serif;
+    font-size: 9px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    opacity: 0.75;
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  .quick-value {
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  /* MAIN CONTAINER */
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 60px 30px;
+  }
+
+  /* SECTION LABELS */
+  .section-label {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    font-size: 10px;
+    color: var(--red);
+    margin-bottom: 6px;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 40px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid var(--light-gold);
+  }
+
+  /* TRAVEL INFO BLOCK */
+  .travel-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 60px;
+  }
+
+  .travel-card {
+    background: var(--white);
+    border: 1px solid var(--light);
+    border-top: 3px solid var(--navy);
+    padding: 24px 28px;
+  }
+
+  .travel-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 14px;
+    color: var(--navy);
+  }
+
+  .travel-card p, .travel-card li {
+    font-size: 15px;
+    color: var(--mid);
+    margin-bottom: 6px;
+    line-height: 1.6;
+  }
+
+  .travel-card ul { list-style: none; }
+
+  .travel-card li::before {
+    content: '—';
+    color: var(--gold);
+    margin-right: 8px;
+  }
+
+  .conf {
+    font-family: 'Raleway', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    color: var(--gold);
+    font-weight: 600;
+    margin-top: 4px;
+    display: block;
+  }
+
+  /* DAY CARDS */
+  .day {
+    margin-bottom: 48px;
+    position: relative;
+  }
+
+  .day-header {
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+    margin-bottom: 0;
+  }
+
+  .day-date-block {
+    background-color: var(--navy);
+    color: var(--white);
+    padding: 20px 24px;
+    min-width: 110px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .day-weekday {
+    font-family: 'Raleway', sans-serif;
+    font-size: 9px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    opacity: 0.65;
+    margin-bottom: 4px;
+  }
+
+  .day-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 900;
+    line-height: 1;
+    color: var(--light-gold);
+  }
+
+  .day-month {
+    font-family: 'Raleway', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-top: 4px;
+    opacity: 0.7;
+  }
+
+  .day-title-block {
+    background-color: var(--red);
+    color: var(--white);
+    padding: 20px 28px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .day-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  .day-location {
+    font-family: 'Raleway', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    opacity: 0.8;
+    margin-top: 4px;
+  }
+
+  .day-body {
+    background: var(--white);
+    border: 1px solid var(--light);
+    border-top: none;
+    padding: 28px 32px;
+  }
+
+  .activity {
+    display: flex;
+    gap: 18px;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--light);
+  }
+
+  .activity:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+
+  .activity-time {
+    font-family: 'Raleway', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    color: var(--gold);
+    text-transform: uppercase;
+    min-width: 80px;
+    padding-top: 3px;
+    flex-shrink: 0;
+  }
+
+  .activity-content h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+
+  .activity-content p {
+    font-size: 15px;
+    color: var(--mid);
+    line-height: 1.6;
+  }
+
+  .tag {
+    display: inline-block;
+    font-family: 'Raleway', sans-serif;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    padding: 3px 8px;
+    border-radius: 2px;
+    margin-right: 6px;
+    margin-top: 8px;
+  }
+
+  .tag-book { background: #fef3cd; color: #856404; }
+  .tag-free { background: #d1e7dd; color: #0a3622; }
+  .tag-pub { background: #e2d9f3; color: #432874; }
+  .tag-food { background: #f8d7da; color: #842029; }
+  .tag-kids { background: #d0e4ff; color: #0d47a1; }
+  .tag-tip { background: var(--light); color: var(--mid); }
+
+  .hotel-note {
+    background: var(--navy);
+    color: var(--white);
+    padding: 12px 20px;
+    font-family: 'Raleway', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.05em;
+    margin-top: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .hotel-note strong { color: var(--light-gold); }
+
+  /* CHECKLIST */
+  .checklist-section {
+    margin-top: 60px;
+  }
+
+  .checklist-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .checklist-card {
+    background: var(--white);
+    border: 1px solid var(--light);
+    padding: 28px;
+  }
+
+  .checklist-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--light-gold);
+  }
+
+  .check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 14px;
+    font-size: 15px;
+    color: var(--mid);
+    line-height: 1.5;
+  }
+
+  .check-box {
+    width: 18px;
+    height: 18px;
+    border: 2px solid var(--light-gold);
+    border-radius: 2px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .urgent { border-color: var(--red) !important; }
+
+  .check-item.is-urgent { color: var(--navy); font-weight: 500; }
+
+  /* PUB LIST */
+  .pub-list {
+    background: var(--navy);
+    color: var(--white);
+    padding: 40px;
+    margin-top: 60px;
+  }
+
+  .pub-list h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--light-gold);
+    margin-bottom: 8px;
+  }
+
+  .pub-list .intro {
+    font-size: 14px;
+    opacity: 0.65;
+    margin-bottom: 28px;
+    font-family: 'Raleway', sans-serif;
+    letter-spacing: 0.05em;
+  }
+
+  .pub-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  .pub-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 14px 16px;
+    background: rgba(255,255,255,0.06);
+    border-left: 3px solid var(--gold);
+  }
+
+  .pub-item.on-route { border-left-color: #4ade80; }
+  .pub-item.stretch { border-left-color: var(--gold); }
+  .pub-item.long-shot { border-left-color: rgba(255,255,255,0.2); opacity: 0.5; }
+
+  .pub-icon { font-size: 20px; flex-shrink: 0; }
+
+  .pub-info h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 2px;
+  }
+
+  .pub-info p {
+    font-size: 12px;
+    opacity: 0.6;
+    font-family: 'Raleway', sans-serif;
+    line-height: 1.4;
+  }
+
+  /* FOOTER */
+  footer {
+    background-color: var(--navy);
+    color: rgba(255,255,255,0.4);
+    text-align: center;
+    padding: 30px;
+    font-family: 'Raleway', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-top: 60px;
+  }
+
+  footer span { color: var(--light-gold); }
+
+  /* RULE */
+  hr.ornate {
+    border: none;
+    text-align: center;
+    margin: 48px 0;
+    color: var(--light-gold);
+    font-size: 18px;
+    letter-spacing: 12px;
+  }
+
+  hr.ornate::before { content: '✦ ✦ ✦'; }
+
+  @media (max-width: 640px) {
+    .travel-grid, .checklist-grid, .pub-grid { grid-template-columns: 1fr; }
+    .quick-item { min-width: 50%; }
+    .day-header { flex-direction: column; }
+    .day-date-block { flex-direction: row; gap: 12px; align-items: center; justify-content: flex-start; padding: 16px 20px; }
+    .day-num { font-size: 28px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <span class="crown">👑</span>
+  <p class="hero-subtitle">The Prance Family &nbsp;·&nbsp; Summer 2026</p>
+  <h1>A Week in <em>Blighty</em></h1>
+  <div class="divider-ornament">· · ·</div>
+  <p class="hero-dates">23 July — 31 July &nbsp;·&nbsp; London &amp; the Chilterns</p>
+</div>
+
+<!-- QUICK STRIP -->
+<div class="quick-strip">
+  <div class="quick-item">
+    <span class="quick-label">Outbound</span>
+    <span class="quick-value">DL32 · ATL→LHR</span>
+  </div>
+  <div class="quick-item">
+    <span class="quick-label">Return</span>
+    <span class="quick-value">DL37 · LHR→ATL</span>
+  </div>
+  <div class="quick-item">
+    <span class="quick-label">First Hotel</span>
+    <span class="quick-value">Crowne Plaza GX</span>
+  </div>
+  <div class="quick-item">
+    <span class="quick-label">London Hotel</span>
+    <span class="quick-value">Kimpton Fitzroy</span>
+  </div>
+  <div class="quick-item">
+    <span class="quick-label">Travellers</span>
+    <span class="quick-value">Jason, Cat, Callum, Esme</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- TRAVEL DETAILS -->
+  <p class="section-label">Logistics</p>
+  <h2 class="section-title">Travel Details</h2>
+
+  <div class="travel-grid">
+
+    <div class="travel-card">
+      <h3>✈️ Outbound Flight</h3>
+      <ul>
+        <li>Delta DL32 — Thu 23 July, 10:05PM ATL</li>
+        <li>Arrives LHR Fri 24 July, 11:20AM (T3)</li>
+        <li>Seats: 52D Cat · 52E Callum · 52F Esme · 52G Jason</li>
+      </ul>
+      <span class="conf">Cat/Callum/Esme: #HWGMXA &nbsp;·&nbsp; Jason: #HWJZYU</span>
+    </div>
+
+    <div class="travel-card">
+      <h3>✈️ Return Flight</h3>
+      <ul>
+        <li>Delta DL37 — Fri 31 July, 3:15PM LHR</li>
+        <li>Arrives ATL 7:49PM</li>
+        <li>Seats: 47C Cat · 47D Callum · 47B Esme · 47A Jason</li>
+      </ul>
+      <span class="conf">Same confirmation numbers as outbound</span>
+    </div>
+
+    <div class="travel-card">
+      <h3>🚗 Rental Car</h3>
+      <ul>
+        <li>Dollar Rent A Car</li>
+        <li>Pick up LHR Terminal 3 on arrival</li>
+        <li>Drop off LHR Car Rental Centre on July 27</li>
+        <li>GBP £264.92 (~$398.93) incl. collision waiver</li>
+        <li>Delta itinerary #73453386456250 — 866-202-1813</li>
+        <li>Dollar: +44 208 156 3834 &nbsp;·&nbsp; help@allianz.com</li>
+        <li>Insurance: Allianz Global Assistance, Policy #2138914718 — 800-419-8016</li>
+      </ul>
+      <span class="conf">Confirmation: #L59307595E0 &nbsp;·&nbsp; Itinerary: #73453386456250</span>
+    </div>
+
+    <div class="travel-card">
+      <h3>🏨 Hotels</h3>
+      <ul>
+        <li><strong>Crowne Plaza Gerrards Cross</strong><br>July 24–27 · King + 2-Double connecting · Spa, indoor pool, sauna</li>
+        <li style="margin-top:10px"><strong>Kimpton Fitzroy London</strong><br>July 27–31 · Two Queen rooms adjacent · Bloomsbury</li>
+      </ul>
+      <span class="conf">Crowne Plaza rooms: #43330429 (King) &amp; #66046343 (2-Double) &nbsp;·&nbsp; reservations@cp-gerrardscross.co.uk<br>Kimpton rooms: #45195012 &amp; #49248285</span>
+    </div>
+
+  </div>
+
+  <!-- ITINERARY -->
+  <p class="section-label">Day by Day</p>
+  <h2 class="section-title">The Itinerary</h2>
+
+  <!-- JULY 23 -->
+  <div class="day">
+    <div class="day-header">
+      <div class="day-date-block">
+        <div class="day-weekday">Thursday</div>
+        <div class="day-num">23</div>
+        <div class="day-month">July</div>
+      </div>
+      <div class="day-title-block">
+        <div class="day-title">Departure Day</div>
+        <div class="day-location">Atlanta, Georgia</div>
+      </div>
+    </div>
+    <div class="day-body">
+      <div class="activity">
+        <div class="activity-time">7:00 PM</div>
+        <div class="activity-content">
+          <h4>Uber to the Airport</h4>
+          <p>Arrive ATL at 7PM to leave plenty of time for the lounge before boarding.</p>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=Hartsfield-Jackson+Atlanta+International+Airport" target="_blank" style="color:var(--gold);">Hartsfield-Jackson Atlanta International Airport</a></p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">Evening</div>
+        <div class="activity-content">
+          <h4>Centurion Lounge</h4>
+          <p>Unwind before the overnight flight — food and drinks for the family ahead of boarding.</p>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=Centurion+Lounge+Atlanta+Airport+Concourse+E" target="_blank" style="color:var(--gold);">Concourse E, ATL</a></p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">10:05 PM</div>
+        <div class="activity-content">
+          <h4>Depart Atlanta — DL32</h4>
+          <p>Delta flight ATL → LHR. Overnight crossing. Seats 52D–52G.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JULY 24 -->
+  <div class="day">
+    <div class="day-header">
+      <div class="day-date-block">
+        <div class="day-weekday">Friday</div>
+        <div class="day-num">24</div>
+        <div class="day-month">July</div>
+      </div>
+      <div class="day-title-block">
+        <div class="day-title">Arrive &amp; Settle In</div>
+        <div class="day-location">Heathrow · Gerrards Cross</div>
+      </div>
+    </div>
+    <div class="day-body">
+      <div class="activity">
+        <div class="activity-time">11:20 AM</div>
+        <div class="activity-content">
+          <h4>Land at Heathrow — Terminal 3</h4>
+          <p>Collect bags, pick up Dollar rental car. Confirm two child car seats are ready. Car seat law: Callum likely needs a high-back booster; Esme needs a full child seat.</p>
+          <div style="background:#f0f4ff; border-left: 3px solid var(--navy); padding: 10px 16px; margin-top:12px; font-size:13px; color: var(--navy);">
+            <strong>Car rental pickup contacts:</strong><br>
+            Delta itinerary #73453386456250 — 866-202-1813<br>
+            Dollar confirmation #L59307595E0 — +44 208 156 3834 / help@allianz.com<br>
+            Insurance: Allianz Global Assistance, Policy #2138914718 — 800-419-8016
+          </div>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=Dollar+Rent+A+Car+Heathrow+Terminal+3" target="_blank" style="color:var(--gold);">Dollar Rent A Car, Heathrow Terminal 3</a></p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">Afternoon</div>
+        <div class="activity-content">
+          <h4>Stop at Dad's for Coffee</h4>
+          <p>Quick visit before heading to the hotel. Drive past Cat's old house and park.</p>
+          <span class="tag tag-tip">~20 min from Heathrow</span>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=4+Kings+Ride+Penn+High+Wycombe+HP10+8BL" target="_blank" style="color:var(--gold);">4 Kings Ride, Penn, High Wycombe HP10 8BL</a></p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">Afternoon</div>
+        <div class="activity-content">
+          <h4>Check In — Crowne Plaza Gerrards Cross</h4>
+          <p>King room + 2-Double connecting premium. Use the spa, indoor pool, and sauna to decompress from the overnight flight. Let the kids burn off energy in the pool.</p>
+          <span class="tag tag-tip">£5/day parking</span>
+          <p style="margin-top:6px; font-size:13px;">Room 1: #43330429 (King) &nbsp;·&nbsp; Room 2: #66046343 (2-Double) &nbsp;·&nbsp; reservations@cp-gerrardscross.co.uk</p>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=Crowne+Plaza+Gerrards+Cross+Oxford+Road+Gerrards+Cross+HP9+2XE" target="_blank" style="color:var(--gold);">Oxford Road, Gerrards Cross, Buckinghamshire HP9 2XE</a></p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">Dinner</div>
+        <div class="activity-content">
+          <h4>Dinner in Beaconsfield</h4>
+          <p>Staying flexible — walk around Old Town and pick something on the spot rather than booking ahead.</p>
+          <span class="tag tag-free">Flexible</span>
+          <span class="tag tag-food">Family Friendly</span>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=Old+Town+Beaconsfield+Buckinghamshire" target="_blank" style="color:var(--gold);">Old Town, Beaconsfield</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JULY 25 -->
+  <div class="day">
+    <div class="day-header">
+      <div class="day-date-block">
+        <div class="day-weekday">Saturday</div>
+        <div class="day-num">25</div>
+        <div class="day-month">July</div>
+      </div>
+      <div class="day-title-block">
+        <div class="day-title">Hair &amp; The Party</div>
+        <div class="day-location">Beaconsfield · Old Queens Head</div>
+      </div>
+    </div>
+    <div class="day-body">
+      <div class="activity">
+        <div class="activity-time">Morning</div>
+        <div class="activity-content">
+          <h4>Cat — The Cutting Studio</h4>
+          <p>Hair appointment before the party.</p>
+          <span class="tag tag-book">Book in Advance</span>
+          <p style="margin-top:10px; font-size:13px; font-style:italic;">⚠️ Flag: the only "Cutting Studio" match found is in Hazlemere, ~4 miles from Beaconsfield — confirm this is the right salon before the trip.</p>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=The+Cutting+Studio+Hazlemere+High+Wycombe+HP15+7AA" target="_blank" style="color:var(--gold);">Hazlemere, High Wycombe HP15 7AA</a></p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">12:00 PM</div>
+        <div class="activity-content">
+          <h4>Party at the Old Queens Head</h4>
+          <p>Booked 12–3PM. Family, friends, the works.</p>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=Old+Queens+Head+Hammersley+Lane+Penn+HP10+8EY" target="_blank" style="color:var(--gold);">Hammersley Lane, Penn, High Wycombe HP10 8EY</a></p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">3:00 PM+</div>
+        <div class="activity-content">
+          <h4>On to Cat's Dad's</h4>
+          <p>Walk back or get picked up. Carry on at his place, or find a pub nearby to extend the afternoon.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JULY 26 -->
+  <div class="day">
+    <div class="day-header">
+      <div class="day-date-block">
+        <div class="day-weekday">Sunday</div>
+        <div class="day-num">26</div>
+        <div class="day-month">July</div>
+      </div>
+      <div class="day-title-block">
+        <div class="day-title">The Chilterns</div>
+        <div class="day-location">Great Missenden · Chequers · Beaconsfield</div>
+      </div>
+    </div>
+    <div class="day-body">
+      <div class="activity">
+        <div class="activity-time">Morning</div>
+        <div class="activity-content">
+          <h4>Peterley Manor Farm, Great Missenden</h4>
+          <p>Pick-your-own strawberries, farm shop, and Barn Kitchen café. Open 9AM–4PM, food served until 3PM. About 15 minutes from the hotel.</p>
+          <span class="tag tag-kids">Great for Kids</span>
+          <span class="tag tag-free">No Booking Needed</span>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=Peterley+Manor+Farm+Peterley+Lane+Great+Missenden+HP16+0HH" target="_blank" style="color:var(--gold);">Peterley Lane, Great Missenden HP16 0HH</a></p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">Late Morning</div>
+        <div class="activity-content">
+          <h4>Chequers &amp; Coombe Hill Walk</h4>
+          <p>National Trust trail past Chequers — the Prime Minister's official country residence — then up to Coombe Hill, the highest point in the Chilterns at 260m. Panoramic views, family-friendly loop of about a mile. 15–20 min from Peterley Farm.</p>
+          <span class="tag tag-free">Free</span>
+          <span class="tag tag-kids">Bring the Wellies</span>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=Coombe+Hill+car+park+HP17+0UR" target="_blank" style="color:var(--gold);">Coombe Hill car park, HP17 0UR</a></p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">Lunch</div>
+        <div class="activity-content">
+          <h4>Lunch at The Woolpack, Stoke Mandeville</h4>
+          <p>Traditional pub roast, open from 11AM. About 25–30 minutes from Peterley Farm.</p>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=The+Woolpack+21+Risborough+Road+Stoke+Mandeville+HP22+5UP" target="_blank" style="color:var(--gold);">21 Risborough Road, Stoke Mandeville HP22 5UP</a></p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">Afternoon</div>
+        <div class="activity-content">
+          <h4>Back to the Hotel</h4>
+          <p>Relax at the Crowne Plaza — pool, spa, downtime — until it's time for dinner.</p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">Evening</div>
+        <div class="activity-content">
+          <h4>Royal Standard of England</h4>
+          <p>Forty Green, near Beaconsfield. Claims to be the oldest freehouse in England at 900 years old. Featured in Hot Fuzz. A pint here is non-negotiable.</p>
+          <span class="tag tag-pub">🍺 Oldest Pub Bucket List</span>
+          <p style="margin-top:10px; font-style:italic; font-size:14px;">Alternative evening: Crazy Bear Beaconsfield — 15th century coaching inn, English or Thai restaurant, fine dining option. Book ahead if going.</p>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=Royal+Standard+of+England+Forty+Green+Road+Beaconsfield+HP9+1XT" target="_blank" style="color:var(--gold);">Forty Green Road, Beaconsfield HP9 1XT</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JULY 27 -->
+  <div class="day">
+    <div class="day-header">
+      <div class="day-date-block">
+        <div class="day-weekday">Monday</div>
+        <div class="day-num">27</div>
+        <div class="day-month">July</div>
+      </div>
+      <div class="day-title-block">
+        <div class="day-title">Move to London</div>
+        <div class="day-location">Gerrards Cross → Heathrow → Bloomsbury</div>
+      </div>
+    </div>
+    <div class="day-body">
+      <div class="activity">
+        <div class="activity-time">9:00 AM</div>
+        <div class="activity-content">
+          <h4>Check Out — Crowne Plaza</h4>
+          <p>Early check-out to give the most time in London. Drive to Heathrow (~20 min).</p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">Morning</div>
+        <div class="activity-content">
+          <h4>Return Rental Car at Heathrow</h4>
+          <p>Dollar Car Rental Centre — take the shuttle from T2/T3, drop the car, then take the free shuttle back to the terminal. Hop on the <strong>Elizabeth line</strong> from T2/T3 into central London (~30 min to Farringdon or Paddington). Tap contactless — same fares as Oyster, kids under 11 travel free.</p>
+          <span class="tag tag-tip">Elizabeth Line: fastest option into the city</span>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=Dollar+Rent+A+Car+Heathrow+Terminal+3" target="_blank" style="color:var(--gold);">Dollar Rent A Car, Heathrow Terminal 3</a></p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">Afternoon</div>
+        <div class="activity-content">
+          <h4>Check In — Kimpton Fitzroy London</h4>
+          <p>Rooms #45195012 and #49248285 — ask to be placed next to each other.</p>
+          <div style="background:#f0f4ff; border-left: 3px solid var(--navy); padding: 12px 16px; margin-top:12px; font-size:14px; color: var(--navy);">
+            <strong>🔑 Kimpton Secret Password:</strong> <em>"In bloom and out of office"</em><br>
+            <strong>🌿 Request a plant for the room at check-in</strong>
+          </div>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=Kimpton+Fitzroy+London+1-8+Russell+Square+London+WC1B+5BE" target="_blank" style="color:var(--gold);">1-8 Russell Square, Bloomsbury WC1B 5BE</a></p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">Evening</div>
+        <div class="activity-content">
+          <h4>Dinner with Dad, Robert &amp; Gill — Covent Garden</h4>
+          <p>Borough Market is tomorrow morning — no point going tonight. Covent Garden is a short walk or quick tube from the Kimpton and has some of London's best group dining.</p>
+          <p style="margin-top: 10px;"><strong>Options:</strong></p>
+          <p><strong>Dishoom</strong> — iconic Bombay café, brilliant for a group, always buzzing. Book ahead, it fills up fast. 📍 <a href="https://www.google.com/maps/search/?api=1&query=Dishoom+12+Upper+St+Martins+Lane+London+WC2H+9FB" target="_blank" style="color:var(--gold);">12 Upper St Martin's Lane</a></p>
+          <p><strong>Rules</strong> — London's oldest restaurant (1798). Traditional British game, pies, and puddings. Atmospheric and memorable. 📍 <a href="https://www.google.com/maps/search/?api=1&query=Rules+35+Maiden+Lane+London+WC2E+7LB" target="_blank" style="color:var(--gold);">35 Maiden Lane</a></p>
+          <p><strong>Café Murano</strong> — Angela Hartnett's Italian. Elegant but not stuffy, great for a group. 📍 <a href="https://www.google.com/maps/search/?api=1&query=Cafe+Murano+36+Tavistock+Street+London+WC2E+7PB" target="_blank" style="color:var(--gold);">36 Tavistock Street</a></p>
+          <p><strong>J. Sheekey</strong> — legendary seafood, theatreland institution. A great first London dinner. 📍 <a href="https://www.google.com/maps/search/?api=1&query=J+Sheekey+28+St+Martins+Court+London+WC2N+4AL" target="_blank" style="color:var(--gold);">28 St Martin's Court</a></p>
+          <span class="tag tag-book">Book Ahead</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JULY 28 -->
+  <div class="day">
+    <div class="day-header">
+      <div class="day-date-block">
+        <div class="day-weekday">Tuesday</div>
+        <div class="day-num">28</div>
+        <div class="day-month">July</div>
+      </div>
+      <div class="day-title-block">
+        <div class="day-title">South Bank Day</div>
+        <div class="day-location">Borough Market · The Shard · Southwark</div>
+      </div>
+    </div>
+    <div class="day-body">
+      <div class="activity">
+        <div class="activity-time">10:00 AM</div>
+        <div class="activity-content">
+          <h4>Borough Market</h4>
+          <p>One of the world's great food markets. Graze your way through — cheese, bread, olives, pastries, coffee. Open 10AM–5PM Tuesdays. Go early before it fills up. Robert and Gill joining this morning.</p>
+          <span class="tag tag-free">Free Entry</span>
+          <span class="tag tag-food">Bring an Appetite</span>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=Borough+Market+8+Southwark+Street+London+SE1+1TL" target="_blank" style="color:var(--gold);">8 Southwark Street, London SE1 1TL</a></p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">10:30 AM</div>
+        <div class="activity-content">
+          <h4>Southwark Cathedral</h4>
+          <p>London's oldest Gothic church, right next to Borough Market. Shakespeare memorial inside — he was a parishioner. Free to enter, 45 minutes well spent.</p>
+          <span class="tag tag-free">Free</span>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=Southwark+Cathedral+London+Bridge+London+SE1+9DA" target="_blank" style="color:var(--gold);">London Bridge, London SE1 9DA</a></p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">Noon</div>
+        <div class="activity-content">
+          <h4>Peter Pan Afternoon Tea — Aqua Shard, Floor 31</h4>
+          <p>The Shard is steps from Borough Market. Floor 31, panoramic London views in every direction. Peter Pan-themed with character food and storytelling touches — the kids will love it. £70 adults / £55 children. Served 12–3:15PM daily.</p>
+          <span class="tag tag-book">⚠️ Book Well in Advance — Most Urgent</span>
+          <span class="tag tag-kids">Kid Favourite</span>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=Aqua+Shard+31+St+Thomas+Street+London+SE1+9RY" target="_blank" style="color:var(--gold);">31 St Thomas Street, London SE1 9RY</a></p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">3:15 PM</div>
+        <div class="activity-content">
+          <h4>The George Inn</h4>
+          <p>Borough High Street. The last surviving galleried coaching inn in London, owned by the National Trust. Shakespeare drank here. A pint to close out the afternoon with Robert and Gill before they head home.</p>
+          <span class="tag tag-pub">🍺 Oldest Pub Bucket List #1</span>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=The+George+Inn+75+Borough+High+Street+London+SE1+1NH" target="_blank" style="color:var(--gold);">75-77 Borough High Street, London SE1 1NH</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JULY 29 -->
+  <div class="day">
+    <div class="day-header">
+      <div class="day-date-block">
+        <div class="day-weekday">Wednesday</div>
+        <div class="day-num">29</div>
+        <div class="day-month">July</div>
+      </div>
+      <div class="day-title-block">
+        <div class="day-title">Classic London</div>
+        <div class="day-location">Buckingham Palace · Westminster · Leicester Square · Covent Garden</div>
+      </div>
+    </div>
+    <div class="day-body">
+      <div class="activity">
+        <div class="activity-time">Morning</div>
+        <div class="activity-content">
+          <h4>Take the Underground</h4>
+          <p>Start the day on the Tube from Russell Square toward St James's Park / Westminster to kick things off.</p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">Morning</div>
+        <div class="activity-content">
+          <h4>Red Bus Tour</h4>
+          <p>Moved here from Monday — hop-on hop-off through this part of town, using it to move between stops today: Parliament, Buckingham Palace, Tower Bridge, St Paul's, Trafalgar Square. Great orientation before a day on foot.</p>
+          <span class="tag tag-kids">Great Orientation for Kids</span>
+          <span class="tag tag-book">Book Tickets in Advance</span>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">Late Morning</div>
+        <div class="activity-content">
+          <h4>Buckingham Palace</h4>
+          <p>Catch the Changing of the Guard if timing works — usually 11AM, but check the schedule in advance as it doesn't happen every day. Let the kids take it all in.</p>
+          <span class="tag tag-free">Free to Watch from Outside</span>
+          <span class="tag tag-kids">Kids Love It</span>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=Buckingham+Palace+London+SW1A+1AA" target="_blank" style="color:var(--gold);">Buckingham Palace, London SW1A 1AA</a></p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">Mid-Morning</div>
+        <div class="activity-content">
+          <h4>Walk Through St James's Park → Westminster</h4>
+          <p>One of London's most beautiful royal parks. An easy 20-minute walk from Buckingham Palace straight to Westminster. Pelicans in the park — genuinely.</p>
+          <span class="tag tag-free">Free</span>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=St+James%27s+Park+London+SW1A+2BJ" target="_blank" style="color:var(--gold);">St James's Park, London SW1A 2BJ</a></p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">Late Morning</div>
+        <div class="activity-content">
+          <h4>Big Ben &amp; Westminster Bridge</h4>
+          <p>The view from the south side of Westminster Bridge is the one. Photos, take it all in, let the kids stand in front of the clock tower.</p>
+          <span class="tag tag-free">Free</span>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=Big+Ben+Westminster+Bridge+London+SW1A+0AA" target="_blank" style="color:var(--gold);">Westminster, London SW1A 0AA</a></p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">Lunch</div>
+        <div class="activity-content">
+          <h4>Leicester Square — Yorkshire Burrito</h4>
+          <p>Tube up to Leicester Square. Grab a Yorkshire Burrito — a celebrated street food find. Wander the square, take in the buzz.</p>
+          <span class="tag tag-food">Street Food</span>
+          <p style="margin-top:6px; font-size:13px; font-style:italic;">⚠️ Yorkshire Burrito is currently trading out of Market Place Food Hall, a newly opened venue — worth confirming it's still there closer to the trip.</p>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=Leicester+Square+London+WC2H" target="_blank" style="color:var(--gold);">Leicester Square, London WC2H</a></p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">Afternoon</div>
+        <div class="activity-content">
+          <h4>Hamleys, Regent Street</h4>
+          <p>The world-famous toy store — a stone's throw from Piccadilly Circus. Let the kids loose for a bit.</p>
+          <span class="tag tag-kids">Great for Kids</span>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=Hamleys+188-196+Regent+Street+London+W1B+5BT" target="_blank" style="color:var(--gold);">188-196 Regent Street, London W1B 5BT</a></p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">Dinner</div>
+        <div class="activity-content">
+          <h4>Inamo — Covent Garden</h4>
+          <p>Interactive pan-Asian restaurant where you order via your tabletop screen. Kids can draw on the table, play games, and choose their own dishes. Soho or Covent Garden locations both work. Book ahead.</p>
+          <span class="tag tag-book">Book Ahead</span>
+          <span class="tag tag-kids">Brilliant for Kids</span>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=Inamo+11-14+Hanover+Place+London+WC2E+9JP" target="_blank" style="color:var(--gold);">11-14 Hanover Place, London WC2E 9JP</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JULY 30 -->
+  <div class="day">
+    <div class="day-header">
+      <div class="day-date-block">
+        <div class="day-weekday">Thursday</div>
+        <div class="day-num">30</div>
+        <div class="day-month">July</div>
+      </div>
+      <div class="day-title-block">
+        <div class="day-title">Knightsbridge &amp; Tower Bridge</div>
+        <div class="day-location">Knightsbridge · Southwark · Tower Bridge</div>
+      </div>
+    </div>
+    <div class="day-body">
+      <div class="activity">
+        <div class="activity-time">Morning</div>
+        <div class="activity-content">
+          <h4>Paradox Museum</h4>
+          <p>Brompton Road, Knightsbridge — directly opposite Harrods. 25 themed rooms, 50+ optical illusions and mind-bending art installations. Allow about 90 minutes. Book ahead.</p>
+          <span class="tag tag-book">Book Ahead</span>
+          <span class="tag tag-kids">Great for All Ages</span>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=Paradox+Museum+London+90+Brompton+Road+London+SW3+1JJ" target="_blank" style="color:var(--gold);">90 Brompton Road, London SW3 1JJ</a></p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">Late Morning</div>
+        <div class="activity-content">
+          <h4>Browse Harrods</h4>
+          <p>Right across the street. You don't have to buy anything. Just let the kids experience the food hall.</p>
+          <span class="tag tag-free">Free to Browse</span>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=Harrods+87-135+Brompton+Road+London+SW1X+7XL" target="_blank" style="color:var(--gold);">87-135 Brompton Road, London SW1X 7XL</a></p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">Midday</div>
+        <div class="activity-content">
+          <h4>Horselydown Old Stairs</h4>
+          <p>South bank of the Thames, just east of Tower Bridge. At low tide, the Thames foreshore opens up — you can walk out onto the riverbed, find pottery shards, old clay pipes, bits of Roman tile. Check tide times in advance and plan to arrive at or just after low tide.</p>
+          <span class="tag tag-tip">⚠️ Check Low Tide Times in Advance</span>
+          <span class="tag tag-kids">Brilliant Mudlarking</span>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=Horselydown+Old+Stairs+Shad+Thames+London" target="_blank" style="color:var(--gold);">Shad Thames, London SE1</a></p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">Afternoon</div>
+        <div class="activity-content">
+          <h4>Pont Plage at Le Pont de la Tour</h4>
+          <p>A French Riviera beach pop-up right on the Thames, next to Tower Bridge. Sand, deck chairs, beach umbrellas, and Tower Bridge as your backdrop. £35–40/head set menu. Open from 12PM, open through October. Book ahead.</p>
+          <span class="tag tag-book">Book Ahead</span>
+          <span class="tag tag-food">Lunch or Afternoon Drinks</span>
+          <p style="margin-top:6px; font-size:13px; font-style:italic;">⚠️ Seasonal pop-up — confirm it's running for our dates.</p>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=Pont+Plage+36D+Shad+Thames+London+SE1+2YE" target="_blank" style="color:var(--gold);">36D Shad Thames, London SE1 2YE</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JULY 31 -->
+  <div class="day">
+    <div class="day-header">
+      <div class="day-date-block">
+        <div class="day-weekday">Friday</div>
+        <div class="day-num">31</div>
+        <div class="day-month">July</div>
+      </div>
+      <div class="day-title-block">
+        <div class="day-title">Last Morning &amp; Departure</div>
+        <div class="day-location">London → Heathrow → Atlanta</div>
+      </div>
+    </div>
+    <div class="day-body">
+      <div class="activity">
+        <div class="activity-time">Morning</div>
+        <div class="activity-content">
+          <h4>Final London Wander</h4>
+          <p>Camden Market for a Yorkshire Burrito farewell breakfast (if you didn't hit it Wednesday), or a detour to <strong>Ted Lasso's pub</strong> — The Prince's Head, 28 The Green, Richmond (on the District line, loosely toward Heathrow).</p>
+          <span class="tag tag-food">Last Bites</span>
+          <p style="margin-top:6px; font-size:13px;">📍 <a href="https://www.google.com/maps/search/?api=1&query=The+Princes+Head+28+The+Green+Richmond+TW9+1LX" target="_blank" style="color:var(--gold);">The Prince's Head, 28 The Green, Richmond TW9 1LX</a></p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">12:30 PM</div>
+        <div class="activity-content">
+          <h4>Leave for Heathrow</h4>
+          <p>Allow at least 2.5 hours before departure. Tube to T3 or take a cab from the hotel. Check in, security, gate — then home.</p>
+        </div>
+      </div>
+      <div class="activity">
+        <div class="activity-time">3:15 PM</div>
+        <div class="activity-content">
+          <h4>Depart Heathrow — DL37</h4>
+          <p>LHR → ATL. Seats 47C Cat · 47D Callum · 47B Esme · 47A Jason. Home by 7:49PM Atlanta time.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="ornate">
+
+  <!-- CHECKLIST -->
+  <div class="checklist-section">
+    <p class="section-label">Pre-Departure</p>
+    <h2 class="section-title">What Still Needs Doing</h2>
+
+    <div class="checklist-grid">
+
+      <div class="checklist-card">
+        <h3>🚨 Book Now</h3>
+        <div class="check-item is-urgent">
+          <div class="check-box urgent"></div>
+          <div><strong>Peter Pan Afternoon Tea — Aqua Shard</strong><br>Most in-demand booking on the list. Book immediately.</div>
+        </div>
+        <div class="check-item" style="opacity:0.6;">
+          <div class="check-box" style="background:#4ade80; border-color:#4ade80; display:flex; align-items:center; justify-content:center; color:#fff; font-size:12px;">✓</div>
+          <div style="text-decoration:line-through;"><strong>Verify UK visa status</strong> for Cat, Callum, and Esme — Done</div>
+        </div>
+        <div class="check-item is-urgent">
+          <div class="check-box urgent"></div>
+          <div><strong>Call Dollar</strong> to confirm two child car seats are reserved on confirmation #L59307595E0</div>
+        </div>
+        <div class="check-item">
+          <div class="check-box"></div>
+          <div>The Cutting Studio for Cat — July 25 morning (confirm this is the right salon — see flag on that day)</div>
+        </div>
+        <div class="check-item">
+          <div class="check-box"></div>
+          <div>Pont Plage at Le Pont de la Tour — July 30</div>
+        </div>
+        <div class="check-item">
+          <div class="check-box"></div>
+          <div>Paradox Museum — July 30</div>
+        </div>
+      </div>
+
+      <div class="checklist-card">
+        <h3>📋 Also Book</h3>
+        <div class="check-item">
+          <div class="check-box"></div>
+          <div>Borough Market area dinner (July 27) — Oma or Le Pont de la Tour require advance booking. Padella is walk-in.</div>
+        </div>
+        <div class="check-item">
+          <div class="check-box"></div>
+          <div>Inamo Covent Garden — July 29 dinner</div>
+        </div>
+        <div class="check-item">
+          <div class="check-box"></div>
+          <div>The Woolpack, Stoke Mandeville — July 26 lunch</div>
+        </div>
+        <div class="check-item">
+          <div class="check-box"></div>
+          <div>Crazy Bear Beaconsfield — only if choosing this over Royal Standard on July 26 evening</div>
+        </div>
+        <div class="check-item">
+          <div class="check-box"></div>
+          <div>Check Buckingham Palace Changing of the Guard schedule for July 29</div>
+        </div>
+        <div class="check-item">
+          <div class="check-box"></div>
+          <div>Check low tide times for Horselydown Old Stairs on July 30</div>
+        </div>
+      </div>
+
+      <div class="checklist-card">
+        <h3>🔑 Kimpton Reminders</h3>
+        <div class="check-item">
+          <div class="check-box"></div>
+          <div>Secret password: <strong>"In bloom and out of office"</strong></div>
+        </div>
+        <div class="check-item">
+          <div class="check-box"></div>
+          <div>Request a plant for the room at check-in</div>
+        </div>
+        <div class="check-item">
+          <div class="check-box"></div>
+          <div>Ask front desk to place rooms #45195012 and #49248285 next to each other</div>
+        </div>
+      </div>
+
+      <div class="checklist-card">
+        <h3>💳 London Transport</h3>
+        <div class="check-item">
+          <div class="check-box"></div>
+          <div>Tap contactless (bank card or phone) on all TfL services — same fares as Oyster, daily/weekly caps apply automatically</div>
+        </div>
+        <div class="check-item">
+          <div class="check-box"></div>
+          <div>Kids under 11 travel FREE on TfL when with a paying adult — no card needed for Callum or Esme</div>
+        </div>
+        <div class="check-item">
+          <div class="check-box"></div>
+          <div>If your card charges foreign transaction fees, pick up a Visitor Oyster card at the airport instead</div>
+        </div>
+        <div class="check-item">
+          <div class="check-box"></div>
+          <div>From Heathrow after car return: <strong>Elizabeth line</strong> from T2/T3 is fastest (~30 min to central London)</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+<!-- PUB BUCKET LIST -->
+<div class="pub-list">
+  <h2>🍺 The Oldest Pub Bucket List</h2>
+  <p class="intro">You won't hit them all — but now you'll know when you're standing next to one.</p>
+  <div class="pub-grid">
+    <div class="pub-item on-route">
+      <div class="pub-icon">🟢</div>
+      <div class="pub-info">
+        <h4>The George Inn</h4>
+        <p>Borough High St · July 28 after tea · On route</p>
+      </div>
+    </div>
+    <div class="pub-item stretch">
+      <div class="pub-icon">🟡</div>
+      <div class="pub-info">
+        <h4>The Mayflower</h4>
+        <p>Rotherhithe · 15 min walk from South Bank · Stretch goal</p>
+      </div>
+    </div>
+    <div class="pub-item stretch">
+      <div class="pub-icon">🟡</div>
+      <div class="pub-info">
+        <h4>Prospect of Whitby</h4>
+        <p>Wapping · London's oldest riverside pub, 1520 · Further east</p>
+      </div>
+    </div>
+    <div class="pub-item stretch">
+      <div class="pub-icon">🟡</div>
+      <div class="pub-info">
+        <h4>Ye Olde Mitre</h4>
+        <p>Ely Place, Holborn · Hidden down a back alley · Hardest to find in London</p>
+      </div>
+    </div>
+    <div class="pub-item stretch">
+      <div class="pub-icon">🟡</div>
+      <div class="pub-info">
+        <h4>Seven Stars</h4>
+        <p>Carey St, Holborn · Same cluster as Ye Olde Mitre</p>
+      </div>
+    </div>
+    <div class="pub-item stretch">
+      <div class="pub-icon">🟡</div>
+      <div class="pub-info">
+        <h4>Cittie of Yorke</h4>
+        <p>High Holborn · One of the longest bars in England</p>
+      </div>
+    </div>
+    <div class="pub-item stretch">
+      <div class="pub-icon">🟡</div>
+      <div class="pub-info">
+        <h4>Ye Olde Cheshire Cheese</h4>
+        <p>Fleet Street · Samuel Johnson's local · Same cluster</p>
+      </div>
+    </div>
+    <div class="pub-item stretch">
+      <div class="pub-icon">🟡</div>
+      <div class="pub-info">
+        <h4>Hoop &amp; Grapes</h4>
+        <p>Aldgate · Near Tower Bridge on July 30 · Opportunistic</p>
+      </div>
+    </div>
+    <div class="pub-item long-shot">
+      <div class="pub-icon">⚫</div>
+      <div class="pub-info">
+        <h4>The Grapes</h4>
+        <p>Limehouse · Partly owned by Ian McKellen · Out of the way</p>
+      </div>
+    </div>
+    <div class="pub-item long-shot">
+      <div class="pub-icon">⚫</div>
+      <div class="pub-info">
+        <h4>Spaniards Inn</h4>
+        <p>Hampstead · Dick Turpin's local · Long shot</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>The Prance Family &nbsp;·&nbsp; <span>United Kingdom · July 2026</span> &nbsp;·&nbsp; Safe travels &amp; mind the gap</p>
+</footer>
+
+</body>
+</html>
